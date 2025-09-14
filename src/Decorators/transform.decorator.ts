@@ -19,7 +19,7 @@ export function TransformNotion<T = unknown>(
 	options: TransformOptions = {},
 ): PropertyDecorator {
 	const transformFn: (params: TransformFnParams) => any = (params: TransformFnParams) =>  {
-		const value = params.value as PropertyValueBase ?? {};
+		const value = (params.value ?? {}) as PropertyValueBase;
 
 		switch (value.type) {
 			case NotionTypes.Number:
