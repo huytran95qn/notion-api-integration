@@ -1,0 +1,28 @@
+{
+  "name": "notion-api-integration",
+  "version": "1.0.0",
+  "description": "A project for integrating with the Notion API.",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "class-transformer": "^0.5.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "ts-node": "^10.9.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/notion-api-integration.git"
+  },
+  "keywords": [
+    "notion",
+    "api",
+    "integration"
+  ],
+  "author": "khachuy.tran",
+  "license": "MIT"
+}
